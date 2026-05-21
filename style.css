@@ -1,0 +1,106 @@
+/* STEP 2: BOX MODEL */
+footer p {
+  width: 300px;
+  border: 5px solid green;
+  padding: 20px;
+  margin: 20px;
+}
+
+
+/* STEP 3: DISPLAY PROPERTY */
+.display-block {
+  display: block;
+}
+
+.display-inline {
+  display: inline;
+}
+
+.display-inline-block {
+  display: inline-block;
+}
+
+.display-none {
+  display: none;
+}
+
+
+/* STEP 4: POSITIONING */
+header {
+  position: relative;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background-color: #333;
+}
+
+.intro {
+  position: relative;
+  top: 10px;
+}
+
+
+/* STEP 5: FLEXBOX (same as container example) */
+nav ul {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+  list-style: none;
+  padding: 10px;
+}
+
+nav ul li {
+  background-color: #04AA6D;
+  color: white;
+  padding: 10px;
+}
+
+
+/* STEP 6: GRID (same as grid-container example) */
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+.grid-item {
+  background-color: #04AA6D;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+/* STEP 7: RESPONSIVE DESIGN */
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .grid-section {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+}
+
+
+/* STEP 8: PSEUDO ELEMENTS */
+p::first-letter {
+  font-size: 24px;
+  color: red;
+}
+
+h2::before {
+  content: "⭐ ";
+}
+
+h2::after {
+  content: " ⭐";
+}
